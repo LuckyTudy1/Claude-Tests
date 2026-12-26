@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+work/frames*/
+work/dense/
+work/candidates/
+work/sheets/
+work/*.raw
+work/candidates/
+work/check/
+work/face_landmarker.task
+work/*.log
+# stock clip not redistributed here: Mixkit clip 51644
+input/*.mp4
